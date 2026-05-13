@@ -1,4 +1,4 @@
-# Concurrent Synchronization Mechanisms Benchmark (HPMR)
+# Concurrent Synchronization Mechanisms Benchmark
 
 This project is a C++ benchmarking suite designed to evaluate the performance of various concurrency control mechanisms in a multi-threaded environment. It was developed as part of an Operating Systems course to deeply understand how different synchronization approaches impact performance, throughput, and CPU utilization when multiple threads contend for shared resources.
 
